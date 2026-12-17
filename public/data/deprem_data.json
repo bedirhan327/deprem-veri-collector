@@ -1,6 +1,346 @@
 [
   {
     "Tarih":"2026.12.17",
+    "Saat":"22:44:20",
+    "Enlem":39.908,
+    "Boylam":25.9265,
+    "Derinlik":6.8,
+    "ML":"2.0",
+    "Yer":"EGE DENIZI",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"21:43:36",
+    "Enlem":38.1303,
+    "Boylam":38.702,
+    "Derinlik":2.9,
+    "ML":"1.3",
+    "Yer":"ALICERI-PUTURGE (MALATYA)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"20:59:26",
+    "Enlem":38.7332,
+    "Boylam":36.5318,
+    "Derinlik":4.8,
+    "ML":"2.1",
+    "Yer":"YUKARIBURANDERE-PINARBASI (KAYSERI)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"20:56:01",
+    "Enlem":35.8917,
+    "Boylam":34.0105,
+    "Derinlik":17.1,
+    "ML":"1.8",
+    "Yer":"AKDENIZ",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"20:33:34",
+    "Enlem":36.9125,
+    "Boylam":28.9755,
+    "Derinlik":22.2,
+    "ML":"1.4",
+    "Yer":"BOZBEL-DALAMAN (MUGLA)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"20:18:37",
+    "Enlem":40.8288,
+    "Boylam":31.6477,
+    "Derinlik":7.0,
+    "ML":"2.2",
+    "Yer":"CUKUROREN-(BOLU)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"20:16:46",
+    "Enlem":39.2288,
+    "Boylam":28.145,
+    "Derinlik":10.1,
+    "ML":"1.7",
+    "Yer":"MANDIRA-SINDIRGI (BALIKESIR)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"20:16:32",
+    "Enlem":39.2317,
+    "Boylam":28.0117,
+    "Derinlik":11.8,
+    "ML":"1.8",
+    "Yer":"SAHINKAYA-SINDIRGI (BALIKESIR)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"20:16:08",
+    "Enlem":39.3292,
+    "Boylam":24.8132,
+    "Derinlik":3.7,
+    "ML":"2.1",
+    "Yer":"EGE DENIZI",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"20:09:42",
+    "Enlem":39.2557,
+    "Boylam":28.1347,
+    "Derinlik":5.4,
+    "ML":"1.6",
+    "Yer":"IBILLER-SINDIRGI (BALIKESIR)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"20:07:37",
+    "Enlem":40.8852,
+    "Boylam":39.8787,
+    "Derinlik":4.9,
+    "ML":"1.4",
+    "Yer":"TASDELEN-YOMRA (TRABZON)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"19:59:07",
+    "Enlem":39.2532,
+    "Boylam":28.1705,
+    "Derinlik":12.5,
+    "ML":"1.2",
+    "Yer":"SINDIRGI (BALIKESIR)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"19:27:58",
+    "Enlem":39.254,
+    "Boylam":28.0983,
+    "Derinlik":11.9,
+    "ML":"1.2",
+    "Yer":"KARAGUR-SINDIRGI (BALIKESIR)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"19:11:08",
+    "Enlem":38.5473,
+    "Boylam":37.977,
+    "Derinlik":4.7,
+    "ML":"1.3",
+    "Yer":"IRIAGAC-YAZIHAN (MALATYA)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"19:11:04",
+    "Enlem":39.2517,
+    "Boylam":28.0905,
+    "Derinlik":8.1,
+    "ML":"1.2",
+    "Yer":"KOZLU-SINDIRGI (BALIKESIR)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"19:09:31",
+    "Enlem":39.2238,
+    "Boylam":28.0455,
+    "Derinlik":15.0,
+    "ML":"1.2",
+    "Yer":"ALAKIR-SINDIRGI (BALIKESIR)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"19:09:03",
+    "Enlem":41.1103,
+    "Boylam":28.9782,
+    "Derinlik":0.0,
+    "ML":"0.8",
+    "Yer":"KAGITHANE (ISTANBUL)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"19:03:38",
+    "Enlem":40.185,
+    "Boylam":31.7802,
+    "Derinlik":1.2,
+    "ML":"2.4",
+    "Yer":"HIRKATEPE-BEYPAZARI (ANKARA)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"18:58:53",
+    "Enlem":38.4082,
+    "Boylam":38.849,
+    "Derinlik":4.6,
+    "ML":"1.6",
+    "Yer":"KARAAGAC-KALE (MALATYA)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"18:56:29",
+    "Enlem":39.2262,
+    "Boylam":28.1352,
+    "Derinlik":8.2,
+    "ML":"1.2",
+    "Yer":"MANDIRA-SINDIRGI (BALIKESIR)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"18:54:49",
+    "Enlem":40.3168,
+    "Boylam":24.0612,
+    "Derinlik":14.6,
+    "ML":"1.2",
+    "Yer":"YUNANISTAN",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"18:54:33",
+    "Enlem":39.2043,
+    "Boylam":28.1028,
+    "Derinlik":8.6,
+    "ML":"1.2",
+    "Yer":"KERTIL-SINDIRGI (BALIKESIR)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"18:54:09",
+    "Enlem":39.2555,
+    "Boylam":28.1228,
+    "Derinlik":16.0,
+    "ML":"1.3",
+    "Yer":"IBILLER-SINDIRGI (BALIKESIR)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"18:52:36",
+    "Enlem":39.2423,
+    "Boylam":28.1003,
+    "Derinlik":7.2,
+    "ML":"2.1",
+    "Yer":"KOZLU-SINDIRGI (BALIKESIR)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"18:52:06",
+    "Enlem":39.2432,
+    "Boylam":28.1797,
+    "Derinlik":5.4,
+    "ML":"2.2",
+    "Yer":"SINDIRGI (BALIKESIR)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"18:50:50",
+    "Enlem":39.2315,
+    "Boylam":28.1517,
+    "Derinlik":7.2,
+    "ML":"1.4",
+    "Yer":"MANDIRA-SINDIRGI (BALIKESIR)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"18:49:52",
+    "Enlem":39.2382,
+    "Boylam":28.1218,
+    "Derinlik":9.4,
+    "ML":"2.2",
+    "Yer":"BAYIRLI-SINDIRGI (BALIKESIR)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"18:49:09",
+    "Enlem":39.238,
+    "Boylam":28.1317,
+    "Derinlik":7.7,
+    "ML":"1.7",
+    "Yer":"MANDIRA-SINDIRGI (BALIKESIR)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"18:47:46",
+    "Enlem":39.151,
+    "Boylam":28.0947,
+    "Derinlik":11.1,
+    "ML":"1.1",
+    "Yer":"ORMANICI-SINDIRGI (BALIKESIR)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"18:46:38",
+    "Enlem":39.2388,
+    "Boylam":28.1448,
+    "Derinlik":8.9,
+    "ML":"2.1",
+    "Yer":"MANDIRA-SINDIRGI (BALIKESIR)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"18:45:46",
+    "Enlem":39.2025,
+    "Boylam":28.0598,
+    "Derinlik":9.4,
+    "ML":"1.4",
+    "Yer":"SAHINKAYA-SINDIRGI (BALIKESIR)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"18:32:05",
+    "Enlem":38.1045,
+    "Boylam":44.2655,
+    "Derinlik":5.0,
+    "ML":"1.8",
+    "Yer":"KIZILCA-BASKALE (VAN)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"18:12:40",
+    "Enlem":38.3767,
+    "Boylam":38.8958,
+    "Derinlik":4.5,
+    "ML":"1.3",
+    "Yer":"KAYABAGLARI-SIVRICE (ELAZIG)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
+    "Saat":"18:06:36",
+    "Enlem":39.238,
+    "Boylam":27.8045,
+    "Derinlik":6.3,
+    "ML":"1.5",
+    "Yer":"BADEMLI-KIRKAGAC (MANISA)",
+    "Cozum":"İlksel"
+  },
+  {
+    "Tarih":"2026.12.17",
     "Saat":"17:55:58",
     "Enlem":39.6262,
     "Boylam":27.7515,
@@ -9657,346 +9997,6 @@
     "Derinlik":5.4,
     "ML":"2.3",
     "Yer":"MOLLAKASIM-(VAN)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"11:07:01",
-    "Enlem":36.0507,
-    "Boylam":27.3588,
-    "Derinlik":5.3,
-    "ML":"1.9",
-    "Yer":"EGE DENIZI",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"10:48:53",
-    "Enlem":37.1165,
-    "Boylam":28.2787,
-    "Derinlik":21.1,
-    "ML":"1.5",
-    "Yer":"YERKESIK-(MUGLA)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"10:26:03",
-    "Enlem":39.0343,
-    "Boylam":27.6385,
-    "Derinlik":14.9,
-    "ML":"1.5",
-    "Yer":"UCAVLU-AKHISAR (MANISA)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"09:41:32",
-    "Enlem":39.4215,
-    "Boylam":39.1205,
-    "Derinlik":6.6,
-    "ML":"1.9",
-    "Yer":"KOSELER-OVACIK (TUNCELI)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"09:32:30",
-    "Enlem":36.007,
-    "Boylam":31.036,
-    "Derinlik":44.6,
-    "ML":"2.3",
-    "Yer":"AKDENIZ",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"09:27:46",
-    "Enlem":41.1352,
-    "Boylam":43.1747,
-    "Derinlik":5.0,
-    "ML":"1.4",
-    "Yer":"SAYMALI-CILDIR (ARDAHAN)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"09:23:04",
-    "Enlem":40.6752,
-    "Boylam":27.4765,
-    "Derinlik":9.4,
-    "ML":"1.9",
-    "Yer":"GUZELKOY ACIKLARI-TEKIRDAG (MARMARA DENIZI)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"08:53:25",
-    "Enlem":37.13,
-    "Boylam":27.8528,
-    "Derinlik":5.5,
-    "ML":"1.8",
-    "Yer":"PINARARASI-MILAS (MUGLA)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"08:48:11",
-    "Enlem":41.7303,
-    "Boylam":42.446,
-    "Derinlik":6.4,
-    "ML":"1.7",
-    "Yer":"TURKIYE-GURCISTAN SINIR BOLGESI",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"08:47:13",
-    "Enlem":37.2333,
-    "Boylam":35.9468,
-    "Derinlik":8.8,
-    "ML":"1.6",
-    "Yer":"TOZLU-KADIRLI (OSMANIYE)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"08:41:36",
-    "Enlem":37.8148,
-    "Boylam":36.1318,
-    "Derinlik":15.1,
-    "ML":"1.6",
-    "Yer":"AYVACIK-SAIMBEYLI (ADANA)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"08:36:20",
-    "Enlem":36.1073,
-    "Boylam":31.5863,
-    "Derinlik":58.7,
-    "ML":"1.7",
-    "Yer":"AKDENIZ",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"08:24:30",
-    "Enlem":38.088,
-    "Boylam":38.4738,
-    "Derinlik":8.7,
-    "ML":"2.2",
-    "Yer":"KARAKOSE-SINCIK (ADIYAMAN)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"08:05:34",
-    "Enlem":39.2148,
-    "Boylam":27.989,
-    "Derinlik":8.9,
-    "ML":"1.9",
-    "Yer":"SAHINKAYA-SINDIRGI (BALIKESIR)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"07:04:06",
-    "Enlem":40.8825,
-    "Boylam":34.3548,
-    "Derinlik":13.3,
-    "ML":"1.5",
-    "Yer":"HALLI-ISKILIP (CORUM)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"06:44:33",
-    "Enlem":38.1383,
-    "Boylam":29.2823,
-    "Derinlik":16.1,
-    "ML":"1.3",
-    "Yer":"KABALAR-CAL (DENIZLI)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"06:43:12",
-    "Enlem":38.8445,
-    "Boylam":42.441,
-    "Derinlik":21.8,
-    "ML":"1.0",
-    "Yer":"KIRKDONUM-AHLAT (BITLIS)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"06:39:32",
-    "Enlem":39.1995,
-    "Boylam":27.9982,
-    "Derinlik":10.4,
-    "ML":"2.6",
-    "Yer":"SAHINKAYA-SINDIRGI (BALIKESIR)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"06:24:12",
-    "Enlem":40.8977,
-    "Boylam":34.3153,
-    "Derinlik":5.4,
-    "ML":"1.3",
-    "Yer":"HACIHALIL-ISKILIP (CORUM)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"06:02:58",
-    "Enlem":38.5947,
-    "Boylam":31.4272,
-    "Derinlik":15.8,
-    "ML":"1.3",
-    "Yer":"UCKUYU-SULTANDAGI (AFYONKARAHISAR)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"05:57:33",
-    "Enlem":38.6208,
-    "Boylam":31.4515,
-    "Derinlik":20.4,
-    "ML":"0.9",
-    "Yer":"UCKUYU-SULTANDAGI (AFYONKARAHISAR)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"05:34:10",
-    "Enlem":37.5308,
-    "Boylam":35.6128,
-    "Derinlik":9.8,
-    "ML":"1.3",
-    "Yer":"AKDAM-KOZAN (ADANA)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"05:29:09",
-    "Enlem":37.6468,
-    "Boylam":35.3562,
-    "Derinlik":6.2,
-    "ML":"1.3",
-    "Yer":"YETIMLI-ALADAG (ADANA)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"05:11:18",
-    "Enlem":37.1063,
-    "Boylam":34.4977,
-    "Derinlik":5.3,
-    "ML":"2.3",
-    "Yer":"ALANYALI-TOROSLAR (MERSIN)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"05:11:02",
-    "Enlem":37.1483,
-    "Boylam":27.9057,
-    "Derinlik":12.0,
-    "ML":"1.5",
-    "Yer":"KARACAAGAC-MILAS (MUGLA)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"05:05:14",
-    "Enlem":37.9113,
-    "Boylam":27.574,
-    "Derinlik":7.4,
-    "ML":"2.0",
-    "Yer":"ABDURRAHMANLAR-GERMENCIK (AYDIN)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"04:30:50",
-    "Enlem":39.45,
-    "Boylam":25.8932,
-    "Derinlik":10.6,
-    "ML":"1.9",
-    "Yer":"GULPINAR ACIKLARI-CANAKKALE (EGE DENIZI)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"04:22:10",
-    "Enlem":38.4247,
-    "Boylam":40.4332,
-    "Derinlik":11.8,
-    "ML":"1.1",
-    "Yer":"KALABA-HANI (DIYARBAKIR)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"04:12:47",
-    "Enlem":39.2357,
-    "Boylam":28.1197,
-    "Derinlik":8.9,
-    "ML":"1.3",
-    "Yer":"BAYIRLI-SINDIRGI (BALIKESIR)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"04:10:38",
-    "Enlem":38.159,
-    "Boylam":38.5055,
-    "Derinlik":19.8,
-    "ML":"1.0",
-    "Yer":"AKSU-SINCIK (ADIYAMAN)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"04:00:39",
-    "Enlem":38.7818,
-    "Boylam":27.14,
-    "Derinlik":11.9,
-    "ML":"1.9",
-    "Yer":"DUZLEN-(MANISA)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"03:45:23",
-    "Enlem":39.2773,
-    "Boylam":28.0183,
-    "Derinlik":9.4,
-    "ML":"1.4",
-    "Yer":"KIZILGUR-SINDIRGI (BALIKESIR)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"03:35:42",
-    "Enlem":38.7887,
-    "Boylam":27.1337,
-    "Derinlik":13.9,
-    "ML":"1.8",
-    "Yer":"DUZLEN-(MANISA)",
-    "Cozum":"İlksel"
-  },
-  {
-    "Tarih":"2026.12.06",
-    "Saat":"03:11:09",
-    "Enlem":37.8802,
-    "Boylam":36.6763,
-    "Derinlik":7.1,
-    "ML":"1.6",
-    "Yer":"SAHINKAYASI-(KAHRAMANMARAS)",
     "Cozum":"İlksel"
   }
 ]
